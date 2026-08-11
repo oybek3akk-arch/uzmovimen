@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#0F172A]">
+      <div class="w-full h-[108px] bg-[#222933] relative">
+        <img src="https://uzmovi.net/images/logo.gif" class="absolute left-[100px]  top-[20px] w-[170px] " alt="">
+        <div
+            class="hidden lg:flex h-full items-center justify-center gap-2 text-[#a5bbdc] text-[14px] absolute left-[620px]">
+            <a href="http://127.0.0.1:8000/index/#"
+                class="w-[117px] h-[101px] border-b-[2px] border-orange-500  hover:bg-orange-500 px-[8px] py-[4px] flex items-center justify-center ">
+                Bosh sahifa
+            </a>
+            <div class="relative">
+                <button onclick="toggleKinolar()"
+                    class="w-[117px] h-[101px] flex items-center justify-center border-b-[2px] border-green-500 hover:bg-green-500 px-[8px] py-[4px] text-[#a5bbdc]">
+                    Kinolar <i class="bi bi-caret-down-fill m-[10px]"></i>
+                </button>
+
+                <div id="kinolarMenu"
+                    class="hidden absolute top-[100%] left-[-380px] mt-[8px] bg-[#232f3d] p-[12px] rounded-[6px] z-[50] w-[1170px] h-[91px] flex gap-4 ">
+
+                    <button
+                        class="bg-[#313e4f] text-[#92a1b1] px-6 py-3 rounded text-sm font-sans transition-colors duration-300 hover:bg-[#3d4d62] hover:text-white">
+                        Tarjima kinolar
+                    </button>
+
+                    <button
+                        class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded duration-300 hover:bg-[#3d4d62] hover:text-white">
+                        Premyeralar
+                    </button>
+
+                    <button
+                        class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                        Hind kinolari
+                    </button>
+
+                    <button
+                        class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                        Multfilm
+                    </button>
+
+                    <button
+                        class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                        Kino yangiliklar
+                    </button>
+
+                    <button
+                        class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                        Kino yangiliklar
+                    </button>
+
+                    <button
+                        class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded duration-300 hover:bg-[#3d4d62] hover:text-white">
+                        Kino yangiliklar
+                    </button>
+                    <button
+                        class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded duration-300 hover:bg-[#3d4d62] hover:text-white">
+                        Kino yangiliklar
+                    </button> <button
+                        class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded duration-300 hover:bg-[#3d4d62] hover:text-white">
+                        Kino yangiliklar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <a href="/serial/"
+                class="w-[117px] h-[101px] flex items-center justify-center border-b-2 border-cyan-500 hover:bg-cyan-500 px-[8px] py-[4px] ">
+                Seriallar
+            </a>
+
+            <a onclick="toggleKinolari()" href="#"
+                class=" w-[117px] h-[101px] flex items-center justify-center  border-b-2 border-red-500 hover:bg-red-500 px-[8px] py-[4px]">
+                Janr <i class="bi bi-caret-down-fill m-[10px]"></i>
+            </a>
+
+            <div id="kinolarMenuu"
+                class="hidden absolute top-[100%] left-[10px] mt-[8px] bg-[#232f3d] p-[12px] rounded-[6px] z-[50] w-[1170px] h-[91px] flex gap-4">
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Premyeralar
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Hind kinolari
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Multfilm
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button> <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button> <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+
+            </div>
+            <a onclick="toggleKinolarii()" href="#"
+                class=" w-[117px] h-[101px] flex items-center justify-center  border-b-2 border-yellow-500 hover:bg-yellow-500 px-[8px] py-[4px]">
+                Yil <i class="bi bi-caret-down-fill m-[10px]"></i>
+            </a>
+
+            <div id="kinolarMenuuu"
+                class="hidden absolute top-[100%] left-[10px] mt-[8px] bg-[#232f3d] p-[12px] rounded-[6px] z-[50] w-[1170px] h-[91px] flex ml-[10px] gap-4">
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Premyeralar
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Hind kinolari
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Multfilm
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button> <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button> <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+            </div>
+            <a onclick="toggleKinolariii()" href="#"
+                class=" w-[117px] h-[101px] flex items-center justify-center  border-b-2 border-purple-500 hover:bg-purple-500 px-[8px] py-[4px]">
+                Mamlakat <i class="bi bi-caret-down-fill m-[10px]"></i>
+            </a>
+
+            <div id="kinolarMenuuuu"
+                class="hidden absolute top-[100%] left-[-10px] mt-[8px] bg-[#232f3d] p-[12px] rounded-[6px] z-[50] w-[1170px] h-[91px] flex gap-4">
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Premyeralar
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Hind kinolari
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Multfilm
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+                <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button> <button
+                    class="bg-[#313e4f] text-[#92a1b1] px-[6px] py-[3px] rounded  duration-300 hover:bg-[#3d4d62] hover:text-white">
+                    Kino yangiliklar
+                </button>
+            </div>
+            <a href="http://127.0.0.1:8000/kinoyangilik/#"
+                class=" w-[117px] h-[101px] flex items-center justify-center  border-b-2 border-orange-500 hover:bg-orange-500 px-[8px] py-[4px]">
+                Kino yangiliklari
+            </a>
+
+        </div>
+
+
+        <button onclick="toggleMenu()"
+            class="lg:hidden absolute right-[3px] top-[20px] bg-[#4a315f] border border-purple-500 text-white w-[90px] h-[40px] rounded">
+            MENYU ☰
+        </button>
+
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#222933] text-[#a5bbdc] ">
+        <div class="block p-[4px] border-b border-orange-500 ">BOSH SAHIFA</div>
+        <a class="block p-[4px] border-b border-green-500">KINOLAR</a>
+        <a class="block p-[4px] border-b border-cyan-500">SERIALLAR</a>
+        <a class="block p-[4px] border-b border-red-500">JANR</a>
+        <a class="block p-[4px] border-b border-yellow-500">YIL</a>
+        <a class="block p-[4px] border-b border-purple-500">MAMLAKAT</a>
+        <a class="block p-[4px] border-b border-orange-500">KINO YANGILIKLARI</a>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("mobileMenu").classList.toggle("hidden");
+        }
+
+        function toggleKinolar() {
+            document.getElementById("kinolarMenu").classList.toggle("hidden");
+
+        }
+        function toggleKinolari() {
+            document.getElementById("kinolarMenuu").classList.toggle("hidden");
+
+        }
+        function toggleKinolari() {
+            document.getElementById("kinolarMenuuu").classList.toggle("hidden");
+
+        }
+        function toggleKinolari() {
+            document.getElementById("kinolarMenuuuu").classList.toggle("hidden");
+
+        }
+        function toggleKinolarii() {
+            document.getElementById("kinolarMenuuuu").classList.toggle("hidden");
+
+        }
+        function toggleKinolariii() {
+            document.getElementById("kinolarMenuuuu").classList.toggle("hidden");
+
+        }
+    </script>
+
+
+    <style>
+        html,
+        body {
+
+            height: 100%;
+
+        }
+
+        body {
+
+            font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+            font-size: 14px;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+
+        }
+
+        swiper-container {
+            width: 1170px;
+            height: 80px;
+            margin: 310px;
+        }
+
+        swiper-slide {
+            text-align: center;
+            font-size: 18px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            display: none;
+        }
+
+        swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            margin: 180px;
+            object-fit: cover;
+            display: none;
+        }
+    </style>
+    </head>
+
+
+    <swiper-container class="mySwiper  h-[90px] overflow-x-auto md: mt-[-25px] " pagination="true"
+        pagination-clickable="true" slides-per-view="4" space-between="30" centered-slides="true">
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[40px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-90px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-220px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-340px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-450px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-580px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-690px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+        <swiper-slide> <img src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                class="w-[56px] h-[56px] rounded-full border-2 cursor-pointer hover:scale-110  hover:shadow-lg ml-[-790px]"></swiper-slide>
+    </swiper-container>
+
+
+    </head>
+
+    <header class=" akam w-full bg-[#131A20]  mt-[-20px] md:mt-[100px] py-6">
+
+        <div class="max-w-[1170px] w-full mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+
+            <div class="flex items-center gap-2 w-full sm:w-auto justify-center sm:justify-start">
+                <div id="login-btn"
+                    class="h-[40px] px-4 border-2 flex items-center justify-center rounded border-[#313842] text-xs text-[#6E879F] cursor-pointer hover:bg-[#304156] transition">
+                    <i class="fa-solid fa-user mr-2"></i>
+                    <a href="#">Kirish</a>
+                </div>
+                <div
+                    class="h-[40px] px-4 border-2 flex items-center justify-center rounded border-[#313842] text-[13px] text-[#6E879F] cursor-pointer hover:bg-[#304156] transition">
+                    <a id="register-btn" href="http://127.0.0.1:8000/royhat/#">Ro'yxatdan o'tish</a>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 relative w-full sm:w-auto justify-center sm:justify-end text-[#6E879F]">
+                <div id="btn"
+                    class="w-[40px] h-[39px] border-2 border-[#313842] rounded flex items-center justify-center hover:bg-[#304156] cursor-pointer transition">
+                    <a href="http://127.0.0.1:8000/film/#">
+                        <i class="fa-solid fa-fire"></i>
+                    </a>
+                </div>
+
+                <div style="display: none;" id="tooltip"
+                    class="w-[130px] text-center h-[30px] absolute z-30 bg-purple-500 rounded bottom-[50px] sm:top-[45px] sm:bottom-auto left-1/2 sm:left-[-45px] transform -translate-x-1/2 sm:translate-x-0 flex items-center justify-center">
+                    <span class="text-xs text-[#fff] font-medium">Eksklyuziv filmlar</span>
+                </div>
+
+                <div
+                    class="w-[40px] h-[39px] border-2 border-[#313842] rounded flex items-center justify-center hover:bg-[#304156] cursor-pointer transition">
+                    <a href="http://127.0.0.1:8000/primyera/#">
+                        <i class="fa-solid fa-film"></i>
+                    </a>
+                </div>
+                <div
+                    class="w-[40px] h-[39px] border-2 border-[#313842] rounded flex items-center justify-center hover:bg-[#304156] cursor-pointer transition">
+                    <a href="http://127.0.0.1:8000/sms/#">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+                </div>
+
+                <div
+                    class="w-[40px] h-[39px] border-2 border-[#313842] rounded flex items-center justify-center hover:bg-[#304156] cursor-pointer transition">
+                    <a href="http://127.0.0.1:8000/qoida/#">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-[1170px] w-full mx-auto px-4 mt-6 flex">
+            <input
+                class="bg-[#222933] text-[#99b1d4] flex-1 h-[40px] pl-4 rounded-l outline-none focus:ring-1 focus:ring-[#313842]"
+                type="text" placeholder="Qidirish....">
+            <button class="bg-[#222933] w-[45px] h-[40px] text-[#99b1d4] rounded-r hover:bg-[#2c3542] transition">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+    </header>
+
+    <section  id="login-modal" style="display: none;"
+        class="fixed inset-0 bg-black/70 flex items-center justify-center z-50 p-4">
+        <div class="bg-[#161d25] p-6 sm:p-8 rounded-lg border border-[#313842] relative w-full max-w-[400px]">
+            <button id="close-modal"
+                class="absolute top-3 right-4 text-[#A5BBDC] hover:text-white text-2xl transition">&times;</button>
+
+            <h2 class="text-xl sm:text-2xl text-center mb-6 text-[#A5BBDC] font-semibold">Tizimga kirish</h2>
+
+            <div class="w-full flex bg-[#28313E] rounded mb-3 items-center px-3">
+                <span class="text-[#A5BBDC]"><i class="fa-solid fa-user"></i></span>
+                <input class="w-full h-[40px] bg-[#28313E] text-white pl-3 outline-none text-sm" type="text"
+                    placeholder="Login yoki email manzil">
+            </div>
+
+            <div class="w-full flex bg-[#28313E] rounded mb-5 items-center px-3">
+                <span class="text-[#A5BBDC]"><i class="fa-solid fa-key"></i></span>
+                <input class="w-full h-[40px] bg-[#28313E] text-white pl-3 outline-none text-sm" type="password"
+                    placeholder="Parol">
+            </div>
+            <div class="w-full">
+                <button
+                    class="w-full h-[40px] text-[#fff] bg-[#638b34] hover:bg-[#4d6d28] rounded font-medium transition text-sm">Kirish</button>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const btn = document.getElementById("btn");
+        const tooltip = document.getElementById("tooltip");
+        const tooltipp = document.getElementById("tooltipp");
+        const loginBtn = document.getElementById("login-btn");
+        const loginModal = document.getElementById("login-modal");
+        const closeModal = document.getElementById("close-modal");
+
+        btn.addEventListener("mouseenter", () => tooltip.style.display = "flex");
+        btn.addEventListener("mouseleave", () => tooltip.style.display = "none");
+
+        loginBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+            loginModal.style.display = "flex";
+        });
+
+        closeModal.addEventListener("click", () => loginModal.style.display = "none");
+
+        window.addEventListener("click", (e) => {
+            if (e.target === loginModal) {
+                loginModal.style.display = "none";
+            }
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+        .swiper {
+            max-width: 1290px;
+            width: 100%;
+            background: #161D25;
+            padding: 20px 0;
+            margin: 0 auto;
+            margin-top: -15px;
+        }
+
+        .swiper-slide {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            width: auto !important;
+        }
+
+        .circle-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            border: 4px solid #3a4a5a;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+
+        .circle-avatar:hover {
+            transform: scale(1.15);
+        }
+
+        .circle-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .somsa {
+            width: 100%;
+
+            height: auto;
+            min-height: 116px;
+            background: #161D25;
+            margin: 0 auto;
+            position: relative;
+            bottom: 510px;
+        }
+
+        .akam {
+
+            height: 146px;
+            margin: 0 auto;
+            position: relative;
+            bottom: 264px;
+        }
+    </style>
+
+    <div class="somsa mt-[-700px] ">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="och()"
+                            src="https://story.uzmovi.net/2026-06-01/80x80_1780267162_3eae0faf3e22d68ead8d.jpg"
+                            alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochi()"
+                            src="https://story.uzmovi.net/2026-06-01/80x80_1780267121_5e259840ffbe48b23585.jpg"
+                            alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochin()"
+                            src="https://story.uzmovi.net/2026-06-01/80x80_1780267036_12666fbd1c40394fb45a.jpg"
+                            alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinn()"
+                            src="https://story.uzmovi.net/2026-06-01/80x80_1780266926_b529ec4d499acc8a5e04.jpg"
+                            alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinny()"
+                            src="https://story.uzmovi.net/2026-05-09/80x80_1778326150_ad263b2682d54a772d73.jpg"
+                            alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyy()"
+                            src="https://story.uzmovi.net/2026-02-08/80x80_prev_6988713395b6d1.29696837.jpg" alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyi()"
+                            src="https://story.uzmovi.net/2025-02-11/80x80_1739287567_8a9f3b7916591af896f7.jpg"
+                            alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyu()"
+                            src="https://story.uzmovi.net/2025-02-13/80x80_1739443767_9bd8223c5c210fac46f0.jpg"
+                            alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuu()"
+                            src="https://story.uzmovi.net/2026-02-09/80x80_prev_6989cd52c3db83.70353608.jpg" alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuu()"
+                            src="https://story.uzmovi.net/2026-02-08/80x80_prev_69886cd7188e74.96443417.jpg" alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuu()"
+                            src="https://story.uzmovi.net/2026-03-03/80x80_prev_69a6c5d0a0df69.53657849.jpg" alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuu()"
+                            src="https://story.uzmovi.net/2026-03-23/80x80_prev_69c06e216bed05.18749912.jpg" alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuuy()"
+                            src="https://story.uzmovi.net/2025-03-13/80x80_1741837948_adcfe16fe67c3e396570.jpeg"
+                            alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuuyy()"
+                            src="https://story.uzmovi.net/2026-03-07/80x80_prev_69ab33cd995a17.49036738.jpg" alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuuyyy()"
+                            src="https://story.uzmovi.net/2025-02-13/80x80_1739444326_1b34d6c4299fb903aa5e.jpg"
+                            alt="Kino">
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuuyyyy()"
+                            src="https://story.uzmovi.net/2026-03-03/80x80_prev_69a6c28be9de54.36170438.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuuyyyyy()"
+                            src="https://story.uzmovi.net/2026-03-23/80x80_prev_69c06e216bed05.18749912.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuuyyyyyu()"
+                            src="https://story.uzmovi.net/2026-03-03/80x80_prev_69a6c5d0a0df69.53657849.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuuyyyyyuu()"
+                            src="https://story.uzmovi.net/2025-02-13/80x80_1739443767_9bd8223c5c210fac46f0.jpg"
+                            alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuuyyyyyuuu()"
+                            src="https://story.uzmovi.net/2026-02-08/80x80_prev_69886cd7188e74.96443417.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img onclick="ochinnyuuuuyyyyyuuuu()"
+                            src="https://story.uzmovi.net/2026-02-09/80x80_prev_6989cd52c3db83.70353608.jpg" alt="Kino">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: "auto",
+            spaceBetween: 18,
+            grabCursor: true,
+            freeMode: true,
+        });
+    </script>
+    <a href="#"
+        class="fixed bottom-[10px] right-[10px] w-[60px] h-[60px] bg-[#24A1DE] rounded-full flex items-center justify-center shadow-[0_0_15px_rgba(36,161,222,0.6)] z-[9999] transition-all duration-200 hover:scale-105 hover:shadow-[0_0_25px_rgba(36,161,222,0.9)]">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-[30px] h-[30px]" fill="white">
+            <path
+                d="M1.102 11.458c-.147-.06-.21-.226-.145-.367.032-.07.093-.125.17-.15L22.186.223c.14-.06.304-.006.38.122.036.06.044.132.022.198l-3.856 21.28c-.027.153-.165.26-.32.247-.056-.005-.11-.027-.152-.064l-6.26-5.46-3.415 3.29c-.11.105-.283.107-.394.004-.047-.043-.073-.105-.073-.17v-4.148l11.4-10.37-14.1 8.273-4.326-1.5z" />
+        </svg>
+    </a>
+    </a>
+
+
+    <div>
+        <div id="modal" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yop()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qiling</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">hiyonat oyinlari</h1>
+                </div>
+            </div>
+
+        </div>
+
+
+
+        <div id="modal2" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopi()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">regin 2</h1>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div id="modal3" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopin()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">qorquv</h1>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div id="modal4" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinn()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">momiyo</h1>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="modal5" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinny()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">motor qanbat</h1>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="modal6" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyy()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">motor qanbat</h1>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="modal7" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyi()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">motor qanbat</h1>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="modal8" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyu()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">sumerking</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal9" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuu()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">tanishing jo blek</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal10" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuu()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">liva sergevish</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal11" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuuu()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">arvoh</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal12" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuuuy()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">lanatlanga rohiba</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal14" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuuuyyy()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">lanatlanga rohiba</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal15" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuuuyyyy()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">lanatlanga rohiba</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal16" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuuuyyyyy()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">lanatlanga rohiba</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal17" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuuuyyyyyu()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">lanatlanga rohiba</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal18" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuuuyyyyyuu()" class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">lanatlanga rohiba</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal19" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuuuyyyyyuuu()"
+                        class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">lanatlanga rohiba</h1>
+                </div>
+            </div>
+
+        </div>
+        <div id="modal20" class="hidden fixed inset-0 flex justify-center z-50">
+
+            <div class="w-[100%] h-[100%] bg-[#1A1A1B] m-[auto] flex items-center justify-center">
+                <div class="w-[432px] h-[100%] bg-black relative pt-[300px]">
+                    <button onclick="yopinnyuuuuyyyyyuuuu()"
+                        class="absolute top-2 right-3 text-3xl font-bold text-white">
+                        ×
+                    </button>
+                    <img src="/static/img/0eb6039a-1a0d-4f9e-845a-015267e10242.png" alt="">
+                    <button class="w-[432px] h-[48px] bg-red-600 mt-[300px]">tomosha qilin</button>
+                    <h1 class="text-white mt-[-90px] text-[19px]">lanatlanga rohiba</h1>
+                </div>
+            </div>
+
+        </div>
+        <script>
+            function och() {
+                document.getElementById("modal").classList.remove("hidden");
+            }
+
+            function yop() {
+                document.getElementById("modal").classList.add("hidden");
+            }
+            function ochi() {
+                document.getElementById("modal2").classList.remove("hidden");
+            }
+
+            function yopi() {
+                document.getElementById("modal2").classList.add("hidden");
+            }
+            function ochin() {
+                document.getElementById("modal3").classList.remove("hidden");
+            }
+
+            function yopin() {
+                document.getElementById("modal3").classList.add("hidden");
+            }
+            function ochinn() {
+                document.getElementById("modal4").classList.remove("hidden");
+            }
+
+            function yopinn() {
+                document.getElementById("modal4").classList.add("hidden");
+            }
+            function ochinny() {
+                document.getElementById("modal5").classList.remove("hidden");
+            }
+
+            function yopinny() {
+                document.getElementById("modal5").classList.add("hidden");
+            }
+
+
+            function ochinnyy() {
+                document.getElementById("modal6").classList.remove("hidden");
+            }
+
+            function yopinnyy() {
+                document.getElementById("modal6").classList.add("hidden");
+            }
+            function ochinnyi() {
+                document.getElementById("modal7").classList.remove("hidden");
+            }
+
+            function yopinnyi() {
+                document.getElementById("modal7").classList.add("hidden");
+            }
+            function ochinnyu() {
+                document.getElementById("modal8").classList.remove("hidden");
+            }
+
+            function yopinnyu() {
+                document.getElementById("modal8").classList.add("hidden");
+            }
+            function ochinnyuu() {
+                document.getElementById("modal9").classList.remove("hidden");
+            }
+
+            function yopinnyuu() {
+                document.getElementById("modal9").classList.add("hidden");
+            }
+            function ochinnyuuu() {
+                document.getElementById("modal10").classList.remove("hidden");
+            }
+
+            function yopinnyuuu() {
+                document.getElementById("modal10").classList.add("hidden");
+            }
+            function ochinnyuuuu() {
+                document.getElementById("modal11").classList.remove("hidden");
+            }
+
+            function yopinnyuuuu() {
+                document.getElementById("modal11").classList.add("hidden");
+            }
+            function ochinnyuuuuy() {
+                document.getElementById("modal12").classList.remove("hidden");
+            }
+
+            function yopinnyuuuuy() {
+                document.getElementById("modal12").classList.add("hidden");
+            }
+            function ochinnyuuuuyy() {
+                document.getElementById("modal13").classList.remove("hidden");
+            }
+
+            function yopinnyuuuuyy() {
+                document.getElementById("modal13").classList.add("hidden");
+            }
+            function ochinnyuuuuyyy() {
+                document.getElementById("modal14").classList.remove("hidden");
+            }
+
+            function yopinnyuuuuyyy() {
+                document.getElementById("modal14").classList.add("hidden");
+            }
+            function ochinnyuuuuyyyy() {
+                document.getElementById("modal15").classList.remove("hidden");
+            }
+
+            function yopinnyuuuuyyyy() {
+                document.getElementById("modal15").classList.add("hidden");
+            }
+            function ochinnyuuuuyyyyy() {
+                document.getElementById("modal16").classList.remove("hidden");
+            }
+
+            function yopinnyuuuuyyyyy() {
+                document.getElementById("modal16").classList.add("hidden");
+            }
+            function ochinnyuuuuyyyyyu() {
+                document.getElementById("modal17").classList.remove("hidden");
+            }
+
+            function yopinnyuuuuyyyyyu() {
+                document.getElementById("modal17").classList.add("hidden");
+            }
+            function ochinnyuuuuyyyyyuu() {
+                document.getElementById("modal18").classList.remove("hidden");
+            }
+
+            function yopinnyuuuuyyyyyuu() {
+                document.getElementById("modal18").classList.add("hidden");
+            }
+            function ochinnyuuuuyyyyyuuu() {
+                document.getElementById("modal19").classList.remove("hidden");
+            }
+
+            function yopinnyuuuuyyyyyuuu() {
+                document.getElementById("modal19").classList.add("hidden");
+            }
+            function ochinnyuuuuyyyyyuuuu() {
+                document.getElementById("modal20").classList.remove("hidden");
+            }
+
+            function yopinnyuuuuyyyyyuuuu() {
+                document.getElementById("modal20").classList.add("hidden");
+            }
+        </script>
+
+    </div>
+    <div class="flex bg-[#0f172a] w-[100%] h-[100vh] justify-center items-center"> 
+
+    <div class="bg-[#0f172a] p-6 min-h-screen text-slate-300 font-sans  justify-center items-start">
+  
+ 
+  <div class="w-full max-w-5xl bg-[#131e31] border border-slate-800 rounded shadow-xl overflow-hidden">
+    
+   
+    <div class="flex justify-between items-center bg-[#111a2e] border-b border-slate-800 p-4">
+      <div class="flex items-center gap-3">
+       
+        <span class="w-1.5 h-7 bg-[#00a3ff] block rounded-sm"></span>
+        <h1 class="text-xl font-bold text-slate-200 tracking-wide uppercase">
+          OBSESSIYA TALVASA UZBEK O'ZBEK TILIDA PREMYERA
+        </h1>
+      </div>
+      
+      <button class="bg-[#00a3ff] text-white p-2.5 rounded hover:bg-[#0082cc] transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"></path>
+        </svg>
+      </button>
+    </div>
+
+   
+    <div class="p-6 bg-[#162238] flex flex-col md:flex-row gap-8">
+      
+     
+      <div class="w-full md:w-[320px] shrink-0 border-4 border-[#1c2d4a] rounded shadow-lg overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&amp;w=500" alt="Poster" class="w-full h-auto object-cover block">
+       
+      </div>
+
+      
+      <div class="flex-1 flex flex-col justify-between">
+        {% for videochi in videochi %}
+        <div class="space-y-2.5 relative before:absolute before:left-2 before:top-4 before:bottom-4 before:w-[2px] before:bg-slate-800">
+          
+          
+          <div class="flex items-center gap-4 relative">
+            <span class="w-4 h-4 rounded-full bg-slate-800 border-4 border-[#162238] z-10 -ml-1"></span>
+            <div class="w-32 bg-[#1b2a44] py-2 px-4 text-xs font-bold text-slate-400  text-center rounded">NOMI</div>
+            <div class="flex bg-[#1a273e] py-2 px-4 w-[440px] text-sm font-semibold text-slate-400 rounded">{{ videochi.nomi }}</div>
+          </div>
+
+        
+          <div class="flex items-center gap-4 relative">
+            <span class="w-4 h-4 rounded-full bg-slate-800 border-4 border-[#162238] z-10 -ml-1"></span>
+            <div class="w-32 bg-[#1b2a44] py-2 px-4 text-xs font-bold text-slate-400  text-center rounded">JANR</div>
+            <div class="flex bg-[#1a273e] w-[440px] py-2 px-4 text-sm font-semibold text-slate-400 rounded">
+              <span class="text-sky-400">{{ videochi.janr }}</span>
+            </div>
+          </div>
+
+        
+          <div class="flex items-center gap-4 relative">
+            <span class="w-4 h-4 rounded-full bg-slate-800 border-4 border-[#162238] z-10 -ml-1"></span>
+            <div class="w-32 bg-[#1b2a44] py-2 px-4 text-xs font-bold text-slate-400  text-center rounded">DAVLATI</div>
+            <div class="flex bg-[#1a273e] w-[440px] py-2 px-4 text-sm font-bold text-slate-300 rounded">{{ videochi.davlati }}</div>
+          </div>
+
+          
+          <div class="flex items-center gap-4 relative">
+            <span class="w-4 h-4 rounded-full bg-slate-800 border-4 border-[#162238] z-10 -ml-1"></span>
+            <div class="w-32 bg-[#1b2a44] py-2 px-4 text-xs font-bold text-slate-400  text-center rounded">YILI</div>
+            <div class="flex bg-[#1a273e] w-[440px] py-2 px-4 text-sm font-bold text-slate-300 rounded">{{ videochi.yili }}</div>
+          </div>
+
+          
+          <div class="flex items-center gap-4 relative">
+            <span class="w-4 h-4 rounded-full bg-slate-800 border-4 border-[#162238] z-10 -ml-1"></span>
+            <div class="w-32 bg-[#1b2a44] py-2 px-4 text-xs font-bold text-slate-400  text-center rounded">TILI</div>
+            <div class="flex bg-[#1a273e] w-[440px] py-2 px-4 text-sm font-semibold text-slate-400 rounded">{{ videochi.tili }}</div>
+          </div>
+
+       
+          <div class="flex items-center gap-4 relative">
+            <span class="w-4 h-4 rounded-full bg-slate-800 border-4 border-[#162238] z-10 -ml-1"></span>
+            <div class="w-32 bg-[#1b2a44] py-2 px-4 text-xs font-bold text-slate-400  text-center rounded">DAVOMIYLIGI</div>
+            <div class="flex-1 bg-[#1a273e] w-[440px] py-2 px-4 text-sm font-semibold text-slate-400 rounded">{{ videochi.davomiyligi }} minut</div>
+          </div>
+
+    
+          <div class="flex items-center gap-4 relative">
+            <span class="w-4 h-4 rounded-full bg-slate-800 border-4 border-[#162238] z-10 -ml-1"></span>
+            <div class="w-32 bg-[#1b2a44] py-2 px-4 text-xs font-bold text-slate-400  text-center rounded">YOSH CHEGARASI  </div>
+            <div class="flex-1 bg-[#1a273e] w-[420px] py-2 px-4 text-sm flex items-center rounded">
+              <span class="bg-[#0082cc] text-white font-bold px-2 py-1 rounded-full text-xs">{{ videochi.yosh }}+</span>
+            </div>
+          </div>
+
+        </div>
+        {% endfor %}
+     
+        <div class="flex justify-center items-center gap-2 mt-6 md:mt-0">
+         
+          <button class="bg-[#1b2a44] border w-[30px] h-[30px] pl-[5px] bg-[green] rounded transition-colors">
+           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-hand-thumbs-down" viewBox="0 0 16 16">
+  <path d="M8.864 15.674c-.956.24-1.843-.484-1.908-1.42-.072-1.05-.23-2.015-.428-2.59-.125-.36-.479-1.012-1.04-1.638-.557-.624-1.282-1.179-2.131-1.41C2.685 8.432 2 7.85 2 7V3c0-.845.682-1.464 1.448-1.546 1.07-.113 1.564-.415 2.068-.723l.048-.029c.272-.166.578-.349.97-.484C6.931.08 7.395 0 8 0h3.5c.937 0 1.599.478 1.934 1.064.164.287.254.607.254.913 0 .152-.023.312-.077.464.201.262.38.577.488.9.11.33.172.762.004 1.15.069.13.12.268.159.403.077.27.113.567.113.856s-.036.586-.113.856c-.035.12-.08.244-.138.363.394.571.418 1.2.234 1.733-.206.592-.682 1.1-1.2 1.272-.847.283-1.803.276-2.516.211a10 10 0 0 1-.443-.05 9.36 9.36 0 0 1-.062 4.51c-.138.508-.55.848-1.012.964zM11.5 1H8c-.51 0-.863.068-1.14.163-.281.097-.506.229-.776.393l-.04.025c-.555.338-1.198.73-2.49.868-.333.035-.554.29-.554.55V7c0 .255.226.543.62.65 1.095.3 1.977.997 2.614 1.709.635.71 1.064 1.475 1.238 1.977.243.7.407 1.768.482 2.85.025.362.36.595.667.518l.262-.065c.16-.04.258-.144.288-.255a8.34 8.34 0 0 0-.145-4.726.5.5 0 0 1 .595-.643h.003l.014.004.058.013a9 9 0 0 0 1.036.157c.663.06 1.457.054 2.11-.163.175-.059.45-.301.57-.651.107-.308.087-.67-.266-1.021L12.793 7l.353-.354c.043-.042.105-.14.154-.315.048-.167.075-.37.075-.581s-.027-.414-.075-.581c-.05-.174-.111-.273-.154-.315l-.353-.354.353-.354c.047-.047.109-.176.005-.488a2.2 2.2 0 0 0-.505-.804l-.353-.354.353-.354c.006-.005.041-.05.041-.17a.9.9 0 0 0-.121-.415C12.4 1.272 12.063 1 11.5 1"></path>
+</svg>
+          </button>
+          
+          
+          <span class="font-bold bg-[#1b2a44] px-3 py-1.5 rounded text-sm ">+50</span>
+          
+
+          <button class="bg-[#1b2a44] border bg-[red]  p-2 rounded transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-hand-thumbs-up" viewBox="0 0 16 16">
+  <path d="M8.864.046C7.908-.193 7.02.53 6.956 1.466c-.072 1.051-.23 2.016-.428 2.59-.125.36-.479 1.013-1.04 1.639-.557.623-1.282 1.178-2.131 1.41C2.685 7.288 2 7.87 2 8.72v4.001c0 .845.682 1.464 1.448 1.545 1.07.114 1.564.415 2.068.723l.048.03c.272.165.578.348.97.484.397.136.861.217 1.466.217h3.5c.937 0 1.599-.477 1.934-1.064a1.86 1.86 0 0 0 .254-.912c0-.152-.023-.312-.077-.464.201-.263.38-.578.488-.901.11-.33.172-.762.004-1.149.069-.13.12-.269.159-.403.077-.27.113-.568.113-.857 0-.288-.036-.585-.113-.856a2 2 0 0 0-.138-.362 1.9 1.9 0 0 0 .234-1.734c-.206-.592-.682-1.1-1.2-1.272-.847-.282-1.803-.276-2.516-.211a10 10 0 0 0-.443.05 9.4 9.4 0 0 0-.062-4.509A1.38 1.38 0 0 0 9.125.111zM11.5 14.721H8c-.51 0-.863-.069-1.14-.164-.281-.097-.506-.228-.776-.393l-.04-.024c-.555-.339-1.198-.731-2.49-.868-.333-.036-.554-.29-.554-.55V8.72c0-.254.226-.543.62-.65 1.095-.3 1.977-.996 2.614-1.708.635-.71 1.064-1.475 1.238-1.978.243-.7.407-1.768.482-2.85.025-.362.36-.594.667-.518l.262.066c.16.04.258.143.288.255a8.34 8.34 0 0 1-.145 4.725.5.5 0 0 0 .595.644l.003-.001.014-.003.058-.014a9 9 0 0 1 1.036-.157c.663-.06 1.457-.054 2.11.164.175.058.45.3.57.65.107.308.087.67-.266 1.022l-.353.353.353.354c.043.043.105.141.154.315.048.167.075.37.075.581 0 .212-.027.414-.075.582-.05.174-.111.272-.154.315l-.353.353.353.354c.047.047.109.177.005.488a2.2 2.2 0 0 1-.505.805l-.353.353.353.354c.006.005.041.05.041.17a.9.9 0 0 1-.121.416c-.165.288-.503.56-1.066.56z"></path>
+</svg>
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+   
+
+
+
+
+<div class="relative bg-[#24303D] max-w-4xl mx-auto my-8 overflow-hidden rounded-2xl h-[240px]  border border-white border-black p-8 md:p-10 ">
+  
+  
+  <div class="absolute -top-24 -left-24 w-48 h-48 bg-amber-500/10 rounded-full blur-[60px] pointer-events-none"></div>
+
+  <div class="relative z-10 flex flex-col  items-start gap-6">
+    
+    
+    <div class="flex-shrink-0 h-">
+      <svg class="w-12 h-12 fill-current transform rotate-180" viewBox="0 0 24 24">
+        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"></path>
+      </svg>
+    </div>
+
+  
+    <div class="flex-grow">
+      <p class="text-gray-300 text-base md:text-lg font-medium  font-sans">
+        Sirli <span class="text-amber-400 font-semibold cursor-pointer hover:text-amber-300 transition-colors duration-200">"One Wish Willow"</span>ni sindirib, sevgilisining qalbini zabt etganidan so'ng, umidsiz romantik o'zi so'ragan narsaga erishganini ko'radi, ammo tez orada ba'zi istaklar qorong'u va dahshatli narxga tushishini anglaydi.
+      </p>
+    </div>
+
+    <div class="hidden md:block flex-shrink-0  align-bottom  select-none">
+      <svg class="w-16 h-16 fill-current" viewBox="0 0 24 24">
+        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"></path>
+      </svg>
+    </div>
+
+  </div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+ <div class="flex items-center justify-center">
+<div class="content flex        pt-5 pb-5   w-[1022px] h-[356px] bg-[#24303d]">
+     <div class="   pb-5 pl-10">
+        <div class="rsm "><img class="w-[183px] h-[250px] border-[2px] border-[#222933]" src="https://images.uzmovi.net/2026-07-05/d8e4360adb45830a3671cb68bf47bdb7.jpg" alt=""></div>
+        <div class="text-[#a5bbdc] flex text-center flex items-center justify-center h-64  text-[13px] w-[183px] h-[66px] bg-[#222933] #a5bbdc">obsessiya talvasa uzbek <br> ozbek tilida premyera</div>
+     </div>
+     <div class="w-[10px]"> </div>
+     <div class=" ">
+        <div class="rsm "><img class="w-[183px] h-[250px] border-[2px] border-[#222933]" src="https://images.uzmovi.net/2026-07-05/a1b02384ca7214c3a47db240695d43d8.jpg" alt=""></div>
+        <div class="text-[#a5bbdc] flex text-center flex items-center justify-center h-64  text-[13px] w-[183px] h-[66px] bg-[#222933] #a5bbdc">Kichkina shahzoda</div>
+     </div>
+     <div class="w-[10px]"> </div>
+     <div class=" ">
+        <div class="rsm "><img class="w-[183px] h-[250px] border-[2px] border-[#222933]" src="https://images.uzmovi.net/2026-07-03/419bb7bd900722500605049d7ae28505.jpg" alt=""></div>
+        <div class="text-[#a5bbdc] flex text-center flex items-center justify-center h-64  text-[13px] w-[183px] h-[66px] bg-[#222933] #a5bbdc">Qo'limdam ushla (2026, premyera, o'zbek tilida, Uzbek)</div>
+     </div>
+     <div class="w-[10px]"> </div>
+     <div class=" ">
+        <div class="rsm "><img class="w-[183px] h-[250px] border-[2px] border-[#222933]" src="https://images.uzmovi.net/2026-07-03/a0caa02e17b3dc3ee16ee0665957cb52.jpg" alt=""></div>
+        <div class="text-[#a5bbdc] flex text-center flex items-center justify-center h-64  text-[13px] w-[183px] h-[66px] bg-[#222933] #a5bbdc">Pan Volodiyevskiy</div>
+     </div>
+     <div class="w-[10px]"> </div>
+     
+    </div>
+    </div>
+    
+    <div class="max-w-5xl mx-auto mt-5 bg-[#1e2a38] text-[white] rounded-md p-6">
+
+   
+    <div class="flex justify-between items-center mb-6">
+        <div class="text-lg">
+            <span class="font-semibold">Izohlar (15)</span>
+            <span class="text-slate-400"> | Qoidalar</span>
+        </div>
+
+        <button class="border border-slate-600 px-4 py-2 rounded text-slate-300 hover:bg-slate-700">
+            SARALASH ▼
+        </button>
+    </div>
+
+    <div class="text-center text-slate-400 text-sm mb-8">
+        Saytda izoh qoldirish uchun iltimos avval avtorizatsiyadan o'ting.
+        <br>
+        <a href="#" class="text-blue-400 hover:underline">
+            Kirish yoki Ro'yxatdan o'tish
+        </a>
+    </div>
+
+    
+    <div class="flex gap-4 mb-8">
+
+        <div class="w-12 h-12 rounded-full border border-slate-400"></div>
+
+        <div class="flex-1">
+
+            <div class="flex items-center gap-2">
+                <h3 class="font-semibold">USA Bekmuradov</h3>
+
+                <span class="text-slate-400 text-sm">
+                    • 1 kun avval
+                </span>
+            </div>
+
+            <p class="text-slate-300 mt-2 leading-7">
+                Kino judayam prosta daxvat koriwga sto'yiviy, uyqudan kechib
+                kordim afsuslanmadim ichizdagi ko'p
+                chustvalarni o'ynatvorarkan.
+            </p>
+
+            <button class="text-slate-400 mt-3 hover:text-white">
+                ♡ Yoqdi (0)
+            </button>
+
+        </div>
+
+    </div>
+
+   
+    <div class="flex gap-4 mb-8">
+
+        <div class="w-12 h-12 rounded-full bg-sky-500 flex items-center justify-center text-3xl">
+            m
+        </div>
+
+        <div class="flex-1">
+
+            <div class="flex items-center gap-2">
+                <h3 class="font-semibold">myprofile The</h3>
+
+                <span class="text-slate-400 text-sm">
+                    • 2 kun avval
+                </span>
+            </div>
+
+            <p class="text-slate-300 mt-2">
+                vapshe jinnicha ekan, maza qildim
+            </p>
+
+            <button class="text-slate-400 mt-3 hover:text-white">
+                ♡ Yoqdi (2)
+ </div
+
+>            <p class="text-slate-300 mt-2"
+>                Shaxobiddin Saidov, IPhoneyiz musur, Samsung oling, yaxshi bo'p ketadi.
+             </p
+
+>            <button class="text-slate-400 mt-3 hover:text-white"
+>                ♡ Yoqdi (1
+)            </button
+
+>        </div
+
+>    </div
+>    <div class="flex gap-4"
+
+>        <img src="https://i.pravatar.cc/150?img=12
+"            class="w-12 h-12 rounded-full object-cover"
+
+>        <div class="flex-1"
+
+>            <div class="flex items-center gap-2"
+>                <h3 class="font-semibold">July Kamron</h3
+
+>                <span class="text-slate-400 text-sm"
+>                    • 2 kun avva
+l                </span
+>            </div
+
+>            <p class="text-slate-300 mt-2"
+>                10/1
+0            </p
+
+>            <button class="text-slate-400 mt-3 hover:text-white"
+>                ♡ Yoqdi (1
+)            </button
+
+>        </div
+
+>    </div
+>    <div class="h-[21px]"></div
+>    <button class="w-[975px]  h-[34px] inline-block mb-0 text-center align-middle relative cursor-pointer text-[12px] bg-[#232f3d] text-[#99b1d4] border border-[#304156] pt-[8px] pr-[14px] pb-[7px] pl-[14px] leading-[1.42857143]">KOPROQ YULASH</button
+></div
+>
+</body>
+</html>

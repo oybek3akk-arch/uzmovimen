@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+<body class="bg-[#1a1f25] ">
+    <div class="w-full h-full md:h-[500px] mt-[-200px] md:mt-[-370px]">
+    <div class="w-full max-w-[1190px] mx-auto px-4 md:p-[100px]">
+
+        <h2 class="text-[#a5bbdc] text-center font-md text-[24px] mb-[20px]">
+            Ro‘yxatdandh o‘tish
+        </h2>
+        <form method="post">
+            {% csrf_token %}
+            <div class="w-full max-w-[400px] h-[40px] bg-[#28313e] rounded-[5px] flex items-center mx-auto">
+                <span class="w-[39px] h-[40px] bg-[#333d4d] text-center p-2 text-[#6e879f]">
+                    <i class="fa-solid fa-envelope"></i>
+                </span>
+                <input class="w-full h-[40px] bg-[#28313e] ml-[20px] text-sm" type="text" name="email" placeholder="Email manzil">
+            </div>
+
+            <div class="w-full max-w-[400px] h-[40px] bg-[#28313e] rounded-[5px] flex items-center mx-auto mt-[10px]">
+                <span class="w-[39px] h-[40px] bg-[#333d4d] text-center p-2 text-[#6e879f]">
+                    <i class="fa-solid fa-user"></i>
+                </span>
+                <input class="w-full h-[40px] bg-[#28313e] ml-[20px] text-sm" type="text" name="username" placeholder="Login">
+            </div>
+
+            <div class="w-full max-w-[400px] h-[40px] bg-[#28313e] rounded-[5px] flex items-center mx-auto mt-[10px]">
+                <span class="w-[39px] h-[40px] bg-[#333d4d] text-center p-2 text-[#6e879f]">
+                    <i class="fa-solid fa-broom"></i>
+                </span>
+                <input class="w-full h-[40px] bg-[#28313e] ml-[20px] text-sm" type="text" name="password" placeholder="Parol">
+            </div>
+
+            <div class="w-full max-w-[400px] h-[40px] bg-[#28313e] rounded-[5px] flex items-center mx-auto mt-[10px]">
+                <span class="w-[39px] h-[40px] bg-[#333d4d] text-center p-2 text-[#6e879f]">
+                    <i class="fa-solid fa-envelope"></i>
+                </span>
+                <input class="w-full h-[40px] bg-[#28313e] ml-[20px] text-sm" type="text" name="confirm_password" placeholder="Parolni tasdiqlash">
+            </div>
+
+            <div class="w-full max-w-[300px] mx-auto mt-[10px] flex items-center">
+                <input class="w-[20px] mt-[5px]" type="checkbox">
+                <a class="text-sm p-1 text-[#6e879f]" href="">
+                    foydalanuvchi shartlariga roziman
+                </a>
+            </div>
+
+            <button type="submit"
+                class=" ml-[300px] w-full max-w-[400px] mx-auto bg-[#638b34] h-[34px] text-center p-1 mt-[10px] text-[#fff]">
+                Davom etish
+            </button>
+        </form>
+
+    </div>
+</div>
+</body>
+{% endblock %}

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uzmovi clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+        html,
+        body {
+            height: 100%;
+            background-color: #131A20;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 14px;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        .swiper {
+            max-width: 1170px;
+            width: 100%;
+            background: #161D25;
+            padding: 20px 0;
+            margin: 0 auto;
+        }
+
+        .swiper-slide {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: auto !important;
+        }
+
+        .circle-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            border: 3px solid #3a4a5a;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .circle-avatar:hover {
+            transform: scale(1.15);
+            border-color: #ff9800;
+        }
+
+        .circle-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body class="bg-[#131A20]">
+
+    <div class="w-full h-[80px] lg:h-[108px] bg-[#222933] relative flex items-center px-4 md:px-8 lg:px-[100px] justify-between">
+        <a href="#">
+            <img src="https://uzmovi.net/images/logo.gif" class="w-[120px] sm:w-[140px] lg:w-[170px] h-auto" alt="Logo">
+        </a>
+        
+        <div class="hidden lg:flex h-full items-center gap-2 text-[#a5bbdc] text-[14px] relative">
+            <a href="#" class="w-[117px] h-[101px] border-b-[2px] border-orange-500 hover:bg-orange-500 px-[8px] py-[4px] flex items-center justify-center transition">
+                Bosh sahifa
+            </a>
+            
+            <div class="relative h-full flex items-center">
+                <button onclick="toggleKinolar()" class="w-[117px] h-[101px] flex items-center justify-center border-b-[2px] border-green-500 hover:bg-green-500 px-[8px] py-[4px] text-[#a5bbdc] transition">
+                    Kinolar <i class="bi bi-caret-down-fill ml-2"></i>
+                </button>
+                <div id="kinolarMenu" class="hidden absolute top-[100%] left-1/2 -translate-x-1/2 mt-[8px] bg-[#232f3d] p-[12px] rounded-[6px] z-[50] w-[90vw] max-w-[1170px] flex flex-wrap gap-3 shadow-lg">
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm transition-colors duration-300 hover:bg-[#3d4d62] hover:text-white">Tarjima kinolar</button>
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm transition-colors duration-300 hover:bg-[#3d4d62] hover:text-white">Premyeralar</button>
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm transition-colors duration-300 hover:bg-[#3d4d62] hover:text-white">Hind kinolari</button>
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm transition-colors duration-300 hover:bg-[#3d4d62] hover:text-white">Multfilm</button>
+                </div>
+            </div>
+
+            <a href="#" class="w-[117px] h-[101px] flex items-center justify-center border-b-2 border-cyan-500 hover:bg-cyan-500 px-[8px] py-[4px] transition">
+                Seriallar
+            </a>
+
+            <div class="relative h-full flex items-center">
+                <button onclick="toggleKinolari()" class="w-[117px] h-[101px] flex items-center justify-center border-b-2 border-red-500 hover:bg-red-500 px-[8px] py-[4px] transition">
+                    Janr <i class="bi bi-caret-down-fill ml-2"></i>
+                </button>
+                <div id="kinolarMenuu" class="hidden absolute top-[100%] left-1/2 -translate-x-1/2 mt-[8px] bg-[#232f3d] p-[12px] rounded-[6px] z-[50] w-[90vw] max-w-[1170px] flex flex-wrap gap-3 shadow-lg">
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm hover:bg-[#3d4d62] hover:text-white">Bo'sa / Melodrama</button>
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm hover:bg-[#3d4d62] hover:text-white">Jangari</button>
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm hover:bg-[#3d4d62] hover:text-white">Komediya</button>
+                </div>
+            </div>
+
+            <div class="relative h-full flex items-center">
+                <button onclick="toggleKinolarii()" class="w-[117px] h-[101px] flex items-center justify-center border-b-2 border-yellow-500 hover:bg-yellow-500 px-[8px] py-[4px] transition">
+                    Yil <i class="bi bi-caret-down-fill ml-2"></i>
+                </button>
+                <div id="kinolarMenuuu" class="hidden absolute top-[100%] left-1/2 -translate-x-1/2 mt-[8px] bg-[#232f3d] p-[12px] rounded-[6px] z-[50] w-[90vw] max-w-[1170px] flex flex-wrap gap-3 shadow-lg">
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm hover:bg-[#3d4d62] hover:text-white">2026</button>
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm hover:bg-[#3d4d62] hover:text-white">2025</button>
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm hover:bg-[#3d4d62] hover:text-white">2024</button>
+                </div>
+            </div>
+
+            <div class="relative h-full flex items-center">
+                <button onclick="toggleKinolariii()" class="w-[117px] h-[101px] flex items-center justify-center border-b-2 border-purple-500 hover:bg-purple-500 px-[8px] py-[4px] transition">
+                    Mamlakat <i class="bi bi-caret-down-fill ml-2"></i>
+                </button>
+                <div id="kinolarMenuuuu" class="hidden absolute top-[100%] left-1/2 -translate-x-1/2 mt-[8px] bg-[#232f3d] p-[12px] rounded-[6px] z-[50] w-[90vw] max-w-[1170px] flex flex-wrap gap-3 shadow-lg">
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm hover:bg-[#3d4d62] hover:text-white">AQSH</button>
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm hover:bg-[#3d4d62] hover:text-white">O'zbekiston</button>
+                    <button class="bg-[#313e4f] text-[#92a1b1] px-4 py-2 rounded text-sm hover:bg-[#3d4d62] hover:text-white">Koreya</button>
+                </div>
+            </div>
+
+            <a href="#" class="w-[117px] h-[101px] flex items-center justify-center border-b-2 border-orange-500 hover:bg-orange-500 px-[8px] py-[4px] transition">
+                Yangiliklar
+            </a>
+        </div>
+
+        <button onclick="toggleMenu()" class="lg:hidden bg-[#4a315f] border border-purple-500 text-white px-4 py-2 rounded hover:bg-purple-800 transition text-sm">
+            MENYU ☰
+        </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#222933] text-[#a5bbdc] divide-y divide-gray-700">
+        <a href="#" class="block p-4 border-l-4 border-orange-500 hover:bg-gray-800">BOSH SAHIFA</a>
+        <a href="#" class="block p-4 border-l-4 border-green-500 hover:bg-gray-800">KINOLAR</a>
+        <a href="#" class="block p-4 border-l-4 border-cyan-500 hover:bg-gray-800">SERIALLAR</a>
+        <a href="#" class="block p-4 border-l-4 border-red-500 hover:bg-gray-800">JANR</a>
+        <a href="#" class="block p-4 border-l-4 border-yellow-500 hover:bg-gray-800">YIL</a>
+        <a href="#" class="block p-4 border-l-4 border-purple-500 hover:bg-gray-800">MAMLAKAT</a>
+        <a href="#" class="block p-4 border-l-4 border-orange-500 hover:bg-gray-800">KINO YANGILIKLARI</a>
+    </div>
+
+    <div class="w-full bg-[#161D25] py-4 border-b border-gray-800 px-4">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img src="https://story.uzmovi.net/2026-06-01/80x80_1780267162_3eae0faf3e22d68ead8d.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img src="https://story.uzmovi.net/2026-06-01/80x80_1780267121_5e259840ffbe48b23585.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img src="https://story.uzmovi.net/2026-06-01/80x80_1780267036_12666fbd1c40394fb45a.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img src="https://story.uzmovi.net/2026-06-01/80x80_1780266926_b529ec4d499acc8a5e04.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img src="https://story.uzmovi.net/2026-05-09/80x80_1778326150_ad263b2682d54a772d73.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img src="https://story.uzmovi.net/2026-02-08/80x80_prev_6988713395b6d1.29696837.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img src="https://story.uzmovi.net/2025-02-11/80x80_1739287567_8a9f3b7916591af896f7.jpg" alt="Kino">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="circle-avatar">
+                        <img src="https://story.uzmovi.net/2025-02-13/80x80_1739443767_9bd8223c5c210fac46f0.jpg" alt="Kino">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="w-full bg-[#131A20] py-6">
+        <div class="max-w-[1170px] w-full mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex flex-col sm:flex-row items-center gap-3 w-full md:w-auto justify-center md:justify-start">
+                <div id="login-btn" class="w-full sm:w-auto h-[42px] px-6 border-2 flex items-center justify-center rounded border-[#313842] text-xs text-[#6E879F] cursor-pointer hover:bg-[#304156] transition font-medium">
+                    <i class="fa-solid fa-user mr-2"></i>
+                    <span>Kirish</span>
+                </div>
+                <a href="#" id="register-btn" class="w-full sm:w-auto h-[42px] px-6 border-2 flex items-center justify-center rounded border-[#313842] text-[13px] text-[#6E879F] hover:bg-[#304156] transition font-medium">
+                    Ro'yxatdan o'tish
+                </a>
+            </div>
+
+            <div class="flex items-center gap-3 relative w-full md:w-auto justify-center md:justify-end text-[#6E879F]">
+                <div id="btn" class="w-[42px] h-[41px] border-2 border-[#313842] rounded flex items-center justify-center hover:bg-[#304156] cursor-pointer transition relative">
+                    <a href="#"><i class="fa-solid fa-fire"></i></a>
+                    <div id="tooltip" class="hidden w-[130px] text-center h-[30px] absolute z-30 bg-purple-500 rounded bottom-[45px] left-1/2 transform -translate-x-1/2 flex items-center justify-center">
+                        <span class="text-xs text-white font-medium">Eksklyuziv filmlar</span>
+                    </div>
+                </div>
+
+                <div class="w-[42px] h-[41px] border-2 border-[#313842] rounded flex items-center justify-center hover:bg-[#304156] cursor-pointer transition">
+                    <a href="#"><i class="fa-solid fa-film"></i></a>
+                </div>
+                <div class="w-[42px] h-[41px] border-2 border-[#313842] rounded flex items-center justify-center hover:bg-[#304156] cursor-pointer transition">
+                    <a href="#"><i class="fa-regular fa-envelope"></i></a>
+                </div>
+                <div class="w-[42px] h-[41px] border-2 border-[#313842] rounded flex items-center justify-center hover:bg-[#304156] cursor-pointer transition">
+                    <a href="#"><i class="fa-solid fa-circle-exclamation"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-[1170px] w-full mx-auto px-4 mt-6 flex">
+            <input class="bg-[#222933] text-[#99b1d4] flex-1 h-[42px] pl-4 rounded-l outline-none focus:ring-1 focus:ring-blue-500 text-sm md:text-base" type="text" placeholder="Qidirish....">
+            <button class="bg-[#222933] w-[50px] h-[42px] text-[#99b1d4] rounded-r hover:bg-[#2c3542] transition border-l border-gray-700">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="login-modal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-50 p-4">
+        <div class="bg-[#161d25] p-6 sm:p-8 rounded-lg border border-[#313842] relative w-full max-w-[400px]">
+            <button id="close-modal" class="absolute top-3 right-4 text-[#A5BBDC] hover:text-white text-2xl transition">&times;</button>
+            <h2 class="text-xl sm:text-2xl text-center mb-6 text-[#A5BBDC] font-semibold">Tizimga kirish</h2>
+            <div class="w-full flex bg-[#28313E] rounded mb-3 items-center px-3">
+                <span class="text-[#A5BBDC]"><i class="fa-solid fa-user"></i></span>
+                <input class="w-full h-[40px] bg-[#28313E] text-white pl-3 outline-none text-sm" type="text" placeholder="Login yoki email">
+            </div>
+            <div class="w-full flex bg-[#28313E] rounded mb-5 items-center px-3">
+                <span class="text-[#A5BBDC]"><i class="fa-solid fa-key"></i></span>
+                <input class="w-full h-[40px] bg-[#28313E] text-white pl-3 outline-none text-sm" type="password" placeholder="Parol">
+            </div>
+            <button class="w-full h-[40px] text-white bg-[#638b34] hover:bg-[#4d6d28] rounded font-medium transition text-sm">Kirish</button>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.mySwiper', {
+            slidesPerView: 'auto',
+            spaceBetween: 15,
+            centeredSlides: false,
+            grabCursor: true
+        });
+
+        function toggleMenu() {
+            document.getElementById("mobileMenu").classList.toggle("hidden");
+        }
+
+        function toggleKinolar() {
+            const current = document.getElementById("kinolarMenu").classList.contains("hidden");
+            closeAllMenus();
+            if (current) {
+                document.getElementById("kinolarMenu").classList.remove("hidden");
+            }
+        }
+
+        function toggleKinolari() {
+            const current = document.getElementById("kinolarMenuu").classList.contains("hidden");
+            closeAllMenus();
+            if (current) {
+                document.getElementById("kinolarMenuu").classList.remove("hidden");
+            }
+        }
+
+        function toggleKinolarii() {
+            const current = document.getElementById("kinolarMenuuu").classList.contains("hidden");
+            closeAllMenus();
+            if (current) {
+                document.getElementById("kinolarMenuuu").classList.remove("hidden");
+            }
+        }
+
+        function toggleKinolariii() {
+            const current = document.getElementById("kinolarMenuuuu").classList.contains("hidden");
+            closeAllMenus();
+            if (current) {
+                document.getElementById("kinolarMenuuuu").classList.remove("hidden");
+            }
+        }
+
+        document.addEventListener("click", function(e) {
+            if (!e.target.closest('.relative')) {
+                closeAllMenus();
+            }
+        });
+
+        function closeAllMenus() {
+            const menus = ["kinolarMenu", "kinolarMenuu", "kinolarMenuuu", "kinolarMenuuuu"];
+            menus.forEach(id => {
+                const element = document.getElementById(id);
+                if (element) element.classList.add("hidden");
+            });
+        }
+
+        const btn = document.getElementById("btn");
+        const tooltip = document.getElementById("tooltip");
+        const loginBtn = document.getElementById("login-btn");
+        const loginModal = document.getElementById("login-modal");
+        const closeModal = document.getElementById("close-modal");
+
+        btn.addEventListener("mouseenter", () => tooltip.classList.remove("hidden"));
+        btn.addEventListener("mouseleave", () => tooltip.classList.add("hidden"));
+
+        loginBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+            loginModal.classList.remove("hidden");
+        });
+
+        closeModal.addEventListener("click", () => loginModal.classList.add("hidden"));
+
+        window.addEventListener("click", (e) => {
+            if (e.target === loginModal) {
+                loginModal.classList.add("hidden");
+            }
+        });
+    </script>
+</body>
+
+</html>
